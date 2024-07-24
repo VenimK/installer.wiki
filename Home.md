@@ -229,4 +229,7 @@ Change the filename in the href attribute and the data-content attribute of the 
 By updating the filenames in these sections, you can ensure that the download links and copy buttons will work correctly with the new script names. Make sure to replace new-filename with your actual filenames.
 
 ##Reboot Scripts
-Also add some reaboot script for API/Relay/Server
+Also add some reboot scripts for API/Relay/Server
+API    = [API REBOOT](https://github.com/VenimK/installer/blob/main/rebootapi.sh)
+Relay  = [RELAY REBOOT](https://github.com/VenimK/installer/blob/main/reboothbbr.sh)
+SERVER = [SERVER REBOOT](https://github.com/VenimK/installer/blob/main/reboothbbs.sh)
