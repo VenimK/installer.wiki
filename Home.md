@@ -227,3 +227,6 @@ Change the filename in the href attribute and the data-content attribute of the 
 ```
 
 By updating the filenames in these sections, you can ensure that the download links and copy buttons will work correctly with the new script names. Make sure to replace new-filename with your actual filenames.
+
+##Reboot Scripts
+Also add some reaboot script for API/Relay/Server
